@@ -41,7 +41,6 @@
 
 - **[netscan](https://github.com/ghost11411/netscan)**: finds live hosts on a network and detects their operating system (Python)
 - **[linux-cleaner](https://github.com/ghost11411/linux-cleaner)**: cleans up Kali, Debian and Ubuntu, and asks before it deletes (Bash)
-- **[pentestlab](https://github.com/ghost11411/pentestlab)**: runs vulnerable web apps in Docker for security practice (Bash)
 
 ## 🏠 Home Lab
 
