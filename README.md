@@ -3,7 +3,12 @@
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 </h3>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=440&height=45&lines=Cyber+Security+Enthusiast;Learning+new+things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=540&height=45&lines=Cybersecurity+and+Network+Enthusiast;Learning+new+things" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  I'm Sourav, a cybersecurity and network enthusiast based in Bangalore.<br>
+  I write small Python and Bash tools for networks and Linux.
 </p>
 
 <h3 align="center">Connect with me:</h3>
@@ -16,33 +21,22 @@
   </a>
 </p>
 
-# <h3 align="center">Languages and Tools:</h3>
+<h3 align="center">Languages and Tools:</h3>
 <p align="center">
 <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://www.javatpoint.com/bash" target="_blank" rel="noreferrer"> <img src="https://github.com/devicons/devicon/blob/master/icons/bash/bash-original.svg" alt="bash" width="40" height="40"/> </a> </p>
+<a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="bash" width="40" height="40"/> </a> </p>
 
+## 🛠️ Projects
 
-# 📈 Productivity Stats:
-<table>
-  <tr>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ghost11411&theme=monokai"  display=block width=100% height=auto  alt="1" ></td>
-   </tr> 
-   <tr>
-      <td><img src="https://activity-graph.herokuapp.com/graph?username=ghost11411&bg_color=1a1b27&color=be90f2&line=638fda&point=35aea1&area=true"  display=block width=100% height=auto alt="3" ></td>
-  </td>
-  </tr>
-</table>
+- **[netscan](https://github.com/ghost11411/netscan)**: finds live hosts on a network and detects their operating system (Python)
+- **[linux-cleaner](https://github.com/ghost11411/linux-cleaner)**: cleans up Kali, Debian and Ubuntu, and asks before it deletes (Bash)
+- **[pentestlab](https://github.com/ghost11411/pentestlab)**: runs vulnerable web apps in Docker for security practice (Bash)
 
-# 📊 Github Activity:
+## 📊 GitHub Activity
 
-<table>
-  <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=ghost11411&theme=radical&show_icons=true"  display=block width=100% height=auto  alt="1" ></td>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghost11411&theme=radical&layout=compact&hide=Jupyter%20Notebook"  display=block width=100% height=auto  alt="2" ></td>
-   </tr> 
-   <tr>
-      <td><img src="https://github-readme-streak-stats.herokuapp.com/?user=ghost11411&theme=tokyonight"  display=block width=100% height=auto alt="3" ></td>
-   <td>
-  </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ghost11411&theme=monokai" width="100%" alt="GitHub profile summary">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ghost11411&theme=tokyonight" alt="GitHub contribution streak">
+</p>
