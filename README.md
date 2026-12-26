@@ -24,14 +24,18 @@
   </a>
 </p>
 
-<h3 align="center">Languages and Tools:</h3>
+<h3 align="center">Languages:</h3>
 <p align="center">
 <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="bash" width="40" height="40"/> </a>
-<a href="https://www.kernel.org" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-<a href="https://www.docker.com" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/> </a>
-<a href="https://www.cisco.com" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/cisco/1BA0D7" alt="cisco" width="40" height="40"/> </a>
-<a href="https://www.microsoft.com/windows" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="windows" width="40" height="40"/> </a> </p>
+<a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="bash" width="40" height="40"/> </a> </p>
+
+<h3 align="center">Certifications:</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA: Cisco Certified Network Associate" title="Cisco Certified Network Associate">
+  <img src="https://img.shields.io/badge/CCNP-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNP: Cisco Certified Network Professional" title="Cisco Certified Network Professional">
+  <img src="https://img.shields.io/badge/CEH-C71F1F?style=for-the-badge" alt="CEH: Certified Ethical Hacker" title="Certified Ethical Hacker">
+  <img src="https://img.shields.io/badge/PJPT-6E40C9?style=for-the-badge" alt="PJPT: Practical Junior Penetration Tester" title="Practical Junior Penetration Tester">
+</p>
 
 ## 🛠️ Projects
 
