@@ -1,59 +1,43 @@
-<h3 align="center">
-  Welcome to Ghost's profile!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=540&height=45&lines=Cybersecurity+and+Network+Enthusiast;Learning+new+things" alt="Typing SVG" />
-</p>
+# Sourav Mishra
 
-<p align="center">
-  I'm Sourav, a cybersecurity and network enthusiast based in Bangalore.<br>
-  I write small Python and Bash tools for networks and Linux.
-</p>
-<p align="center">
-  <a href="https://ghost-builds.vercel.app/"><img src="https://img.shields.io/badge/Visit_my_website-C71F1F?style=for-the-badge" alt="Visit my website"></a>
-</p>
+**Network and Cybersecurity Engineer** · Bangalore, India
 
-<h3 align="center">Connect with me:</h3>
-<p align="center"> 
-<a href="https://instagram.com/sourav_mishra141" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sourav_mishra141" height="30" width="40" /></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-<a href="https://linkedin.com/in/souravm297" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="suvz297" height="30" width="40" /></a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a class="mailto" href="mailto:souravm297@gmail.com" target="blank"><img align="center" width="40px" height="30" alt="gmail" src="https://cdn-icons-png.flaticon.com/512/281/281769.png"> 
-  </a>
-</p>
+I run and protect networks, find weak spots before attackers do, and write Python and Bash tools that take over the routine work. I have nearly 4 years of experience, covering 50+ network devices and 500+ endpoints for companies across Asia Pacific.
 
-<h3 align="center">Languages:</h3>
-<p align="center">
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="bash" width="40" height="40"/> </a> </p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-1F6FEB?style=flat-square)](https://ghost-builds.vercel.app/)
+[![Experience](https://img.shields.io/badge/Experience-1F6FEB?style=flat-square)](https://ghost-builds.vercel.app/experience)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1F6FEB?style=flat-square)](https://www.linkedin.com/in/souravm297)
+[![Email](https://img.shields.io/badge/Email-1F6FEB?style=flat-square)](mailto:souravm297@gmail.com)
 
-<h3 align="center">Certifications:</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA: Cisco Certified Network Associate" title="Cisco Certified Network Associate">
-  <img src="https://img.shields.io/badge/CCNP-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNP: Cisco Certified Network Professional" title="Cisco Certified Network Professional">
-  <img src="https://img.shields.io/badge/CEH-C71F1F?style=for-the-badge" alt="CEH: Certified Ethical Hacker" title="Certified Ethical Hacker">
-  <img src="https://img.shields.io/badge/PJPT-6E40C9?style=for-the-badge" alt="PJPT: Practical Junior Penetration Tester" title="Practical Junior Penetration Tester">
-</p>
+## Projects
 
-## 🛠️ Projects
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**pentestlab**](https://github.com/ghost11411/pentestlab) | Runs practice labs for web, network, Active Directory, cloud and defence skills on your own machine. Expanded from [eystsen/pentestlab](https://github.com/eystsen/pentestlab). | Bash, Docker, Python |
+| [**netscan**](https://github.com/ghost11411/netscan) | Finds the devices on a network, detects their operating systems and flags risky open ports. No extra packages needed. | Python |
+| [**linux-cleaner**](https://github.com/ghost11411/linux-cleaner) | Cleans up Kali, Debian and Ubuntu. Shows what it found and asks before deleting anything. | Bash |
 
-- **[netscan](https://github.com/ghost11411/netscan)**: finds live hosts on a network and detects their operating system (Python)
-- **[linux-cleaner](https://github.com/ghost11411/linux-cleaner)**: cleans up Kali, Debian and Ubuntu, and asks before it deletes (Bash)
-- **[pentestlab](https://github.com/ghost11411/pentestlab)**: runs vulnerable web apps in Docker for security practice (Bash)
+## Skills
 
-## 🏠 Home Lab
+| Area | Tools and technologies |
+| --- | --- |
+| **Networking** | OSPF, EIGRP, BGP, HSRP, VRRP, VLANs, DNS, DHCP |
+| **Firewalls and VPN** | Palo Alto, Cisco ASA, Fortinet, OPNsense, IPSec, SSL VPN |
+| **Security testing** | Nmap, Nessus, Burp Suite, Metasploit, BloodHound |
+| **Detection and response** | Wireshark, Wazuh, Splunk, Microsoft Sentinel |
+| **Systems and automation** | Windows, Linux, Active Directory, Proxmox, Docker, Python, Bash, Git |
 
-I run my own small network at home, split into zones, with its own servers, DNS and monitoring. It's where I practice, test and host the things I use.
+## Certifications
 
-I can help with networks and security, self-hosted servers, Minecraft and Discord servers, and Windows tuning. [Get in touch through my website](https://ghost-builds.vercel.app/).
+- **CCNP**: Cisco Certified Network Professional
+- **CCNA**: Cisco Certified Network Associate
+- **CEH**: Certified Ethical Hacker
+- **PJPT**: Practical Junior Penetration Tester
 
-## 📊 GitHub Activity
+## Home lab
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ghost11411&theme=monokai" width="100%" alt="GitHub profile summary">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ghost11411&theme=tokyonight" alt="GitHub contribution streak">
-</p>
+I built and run my own network at home, split into zones behind an OPNsense firewall, with DNS filtering, Wazuh monitoring and self-hosted services on Proxmox. It's where I practise, test and host the things I use.
+
+---
+
+For work or a copy of my resume, [use the form on my website](https://ghost-builds.vercel.app/experience#resume).
