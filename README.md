@@ -1,13 +1,27 @@
-# Sourav Mishra
+<h1 align="center">Sourav Mishra</h1>
 
-**Network and Cybersecurity Engineer** · Bangalore, India
+<p align="center">
+  <img src="assets/headline.svg" alt="Network and Cybersecurity Engineer" width="540">
+</p>
 
-I run and protect networks, find weak spots before attackers do, and write Python and Bash tools that take over the routine work. I have nearly 4 years of experience, covering 50+ network devices and 500+ endpoints for companies across Asia Pacific.
+<p align="center">
+  Based in Bangalore, India. I run and protect networks, find weak spots before attackers do, and write Python and Bash tools that take over the routine work. I have nearly 4 years of experience, covering 50+ network devices and 500+ endpoints for companies across Asia Pacific.
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1F6FEB?style=flat-square)](https://ghost-builds.vercel.app/)
-[![Experience](https://img.shields.io/badge/Experience-1F6FEB?style=flat-square)](https://ghost-builds.vercel.app/experience)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1F6FEB?style=flat-square)](https://www.linkedin.com/in/souravm297)
-[![Email](https://img.shields.io/badge/Email-1F6FEB?style=flat-square)](mailto:souravm297@gmail.com)
+<p align="center">
+  <a href="https://ghost-builds.vercel.app/"><img src="assets/portfolio.svg" alt="Portfolio" width="112" height="36"></a>
+  <a href="https://ghost-builds.vercel.app/experience"><img src="assets/experience.svg" alt="Experience" width="130" height="36"></a>
+  <a href="https://www.linkedin.com/in/souravm297"><img src="assets/linkedin.svg" alt="LinkedIn" width="110" height="36"></a>
+  <a href="mailto:souravm297@gmail.com"><img src="assets/email.svg" alt="Email" width="94" height="36"></a>
+</p>
+
+<h3 align="center">Languages</h3>
+
+<p align="center">
+  <img src="assets/python.svg" alt="Python" title="Python" width="44" height="44">
+  &nbsp;&nbsp;
+  <img src="assets/bash.svg" alt="Bash" title="Bash" width="44" height="44">
+</p>
 
 ## Projects
 
