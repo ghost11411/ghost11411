@@ -29,7 +29,7 @@
 | --- | --- | --- |
 | [**pentestlab**](https://github.com/ghost11411/pentestlab) | Runs practice labs for web, network, Active Directory, cloud and defence skills on your own machine. | Bash, Docker, Python |
 | [**netscan**](https://github.com/ghost11411/netscan) | Finds the devices on a network, detects their operating systems and flags risky open ports. No extra packages needed. | Python |
-| [**linux-cleaner**](https://github.com/ghost11411/linux-cleaner) | Cleans up Kali, Debian and Ubuntu. Shows what it found and asks before deleting anything. | Bash |
+| [**linux-helper-script**](https://github.com/ghost11411/linux-helper-script) | Updates, repairs, cleans and checks Linux systems based on Debian, Fedora and Arch. Shows what would change and asks first. | Bash |
 
 ## Skills
 
